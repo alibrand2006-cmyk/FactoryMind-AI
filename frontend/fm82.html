@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FactoryMind AI • Asset review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eeeff0;color:#202428;font:14px Inter,Arial,sans-serif;display:flex;flex-direction:column;height:100dvh}
+header,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:14px 3%;justify-content:space-between}
+header{background:#202428;color:white}strong{font-size:18px}strong span{color:#36c8b9}button{cursor:pointer;border:1px solid #556067;background:transparent;color:inherit;padding:9px 14px;border-radius:5px;font:inherit}
+button.active,button:hover{background:#006c67;color:white;border-color:#12b8ab}main{flex:1;min-height:0;position:relative}canvas{display:block;width:100%;height:100%}#state{position:absolute;top:16px;left:3%;padding:10px 14px;background:white;border-radius:4px;pointer-events:none}footer{background:white}select{padding:8px;border:1px solid #ccd2d4;border-radius:4px}
+</style></head><body>
+<header><strong><span>F</span> &nbsp;FactoryMind AI</strong><nav><button id="overview">Overview</button><button id="floor">3D Factory</button><button id="inspect">Inspector</button></nav><small>ASSET REVIEW &nbsp; / &nbsp; 8.2</small></header>
+<main><div id="state" role="status">Loading factory…</div></main>
+<footer><nav><select aria-label="Inspect machine" disabled></select><button id="reset">Reset camera</button></nav><span>Drag to orbit · Scroll to zoom · Click a machine to inspect</span></footer>
+<script type="module" src="/fm82.js"></script></body></html>

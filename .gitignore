@@ -1,0 +1,28 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Local editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local configuration and simulator data
+.env.*
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.log
+FactoryMind_810_*.txt

@@ -1,0 +1,12 @@
+Feature,Importance (%)
+Rotational speed [rpm],21.35154289440108
+Mechanical Power,17.976174353752153
+Torque [Nm],17.706661640536314
+Tool wear [min],14.447260270527899
+Wear x Torque,11.468870806490258
+Temperature Difference,8.454150155130517
+Air temperature [K],4.885254904095799
+Process temperature [K],2.72774646663742
+Type_M,0.39485063226207784
+Type_L,0.37779625498559893
+Type_H,0.2096916211808719

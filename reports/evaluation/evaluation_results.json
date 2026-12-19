@@ -1,0 +1,67 @@
+{
+    "model": "Tuned Random Forest",
+    "training_records": 8000,
+    "testing_records": 2000,
+    "metrics": {
+        "Accuracy": 0.991,
+        "Precision": 0.916667,
+        "Recall": 0.808824,
+        "F1 Score": 0.859375,
+        "ROC-AUC": 0.983559,
+        "Average Precision": 0.870011
+    },
+    "confusion_matrix": {
+        "true_negative": 1927,
+        "false_positive": 5,
+        "false_negative": 13,
+        "true_positive": 55
+    },
+    "correct_predictions": 1982,
+    "incorrect_predictions": 18,
+    "feature_importance": [
+        {
+            "Feature": "Rotational speed [rpm]",
+            "Importance (%)": 21.35154289440108
+        },
+        {
+            "Feature": "Mechanical Power",
+            "Importance (%)": 17.976174353752153
+        },
+        {
+            "Feature": "Torque [Nm]",
+            "Importance (%)": 17.706661640536314
+        },
+        {
+            "Feature": "Tool wear [min]",
+            "Importance (%)": 14.447260270527899
+        },
+        {
+            "Feature": "Wear x Torque",
+            "Importance (%)": 11.468870806490258
+        },
+        {
+            "Feature": "Temperature Difference",
+            "Importance (%)": 8.454150155130517
+        },
+        {
+            "Feature": "Air temperature [K]",
+            "Importance (%)": 4.885254904095799
+        },
+        {
+            "Feature": "Process temperature [K]",
+            "Importance (%)": 2.72774646663742
+        },
+        {
+            "Feature": "Type_M",
+            "Importance (%)": 0.39485063226207784
+        },
+        {
+            "Feature": "Type_L",
+            "Importance (%)": 0.37779625498559893
+        },
+        {
+            "Feature": "Type_H",
+            "Importance (%)": 0.2096916211808719
+        }
+    ]
+}

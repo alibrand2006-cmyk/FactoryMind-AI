@@ -1,0 +1,21 @@
+{
+    "selected_model": "Tuned Random Forest",
+    "selected_model_file": "best_model.joblib",
+    "selection_metric": "f1",
+    "input_features": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "training_records": 8000,
+    "model_files": {
+        "Logistic Regression": "logistic_regression.joblib",
+        "Decision Tree": "decision_tree.joblib",
+        "Tuned Random Forest": "random_forest.joblib",
+        "K-Nearest Neighbors": "knn.joblib",
+        "Tuned XGBoost": "xgboost.joblib"
+    }
+}

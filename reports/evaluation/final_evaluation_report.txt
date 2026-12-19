@@ -1,0 +1,61 @@
+
+FACTORYMIND AI
+FINAL MODEL EVALUATION REPORT
+==========================================
+
+Student: Ali Abbas
+
+University: Superior University
+Subject: Artificial Intelligence Lab
+
+MODEL INFORMATION
+------------------------------------------
+Selected Model: Tuned Random Forest
+Dataset: AI4I 2020 Predictive Maintenance
+Training Records: 8000
+Testing Records: 2000
+
+PERFORMANCE METRICS
+------------------------------------------
+Accuracy:          99.10%
+Precision:         91.67%
+Recall:            80.88%
+F1 Score:          85.94%
+ROC-AUC:           98.36%
+Average Precision: 87.00%
+
+CONFUSION MATRIX
+------------------------------------------
+True Negatives:  1927
+False Positives: 5
+False Negatives: 13
+True Positives:  55
+
+PREDICTION SUMMARY
+------------------------------------------
+Correct Predictions:   1982
+Incorrect Predictions: 18
+
+FEATURE IMPORTANCE
+------------------------------------------
+                Feature  Importance (%)
+ Rotational speed [rpm]           21.35
+       Mechanical Power           17.98
+            Torque [Nm]           17.71
+        Tool wear [min]           14.45
+          Wear x Torque           11.47
+ Temperature Difference            8.45
+    Air temperature [K]            4.89
+Process temperature [K]            2.73
+                 Type_M            0.39
+                 Type_L            0.38
+                 Type_H            0.21
+
+LIMITATIONS
+------------------------------------------
+The model was evaluated on synthetic data.
+Some machine failures remain undetected.
+Real industrial deployment requires further
+testing and validation.
+
+==========================================

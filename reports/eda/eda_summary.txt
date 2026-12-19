@@ -1,0 +1,34 @@
+
+FACTORYMIND AI - EDA SUMMARY
+========================================
+
+Total Records: 10000
+Total Columns: 14
+
+Healthy Records: 9661
+Failed Records: 339
+Overall Failure Rate: 3.39%
+
+Most Common Failure Flag:
+Heat Dissipation Failure (115 records)
+
+Torque-Speed Correlation:
+-0.875
+
+Highest Failure Rate by Tool Wear:
+201-260 minutes
+Rate: 15.49%
+
+Highest Failure Rate by Product Type:
+Low
+Rate: 3.92%
+
+Outlier Analysis:
+                Feature  Lower Bound  Upper Bound  Outliers  Failed Outliers
+    Air temperature [K]       293.50       306.30         0                0
+Process temperature [K]       305.35       314.55         0                0
+ Rotational speed [rpm]      1139.50      1895.50       418               35
+            Torque [Nm]        12.80        67.20        69               62
+        Tool wear [min]      -110.50       325.50         0                0
+
+========================================

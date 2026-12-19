@@ -1,0 +1,5 @@
+.fm .fm-api{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:12px;font-weight:550;color:#8b5600;white-space:nowrap;padding:4px 8px;border-radius:4px;background:#fff4dd}
+.fm .fm-api[data-ready=true]{background:#e5f4ef;color:#006c56}
+.fm .fm-api[data-ready=true] i{background:#168044}
+.fm .fm-api:hover{text-decoration:underline}
+@media(max-width:1000px){.fm header{height:auto;min-height:49px;padding:7px 10px;flex-wrap:wrap}}

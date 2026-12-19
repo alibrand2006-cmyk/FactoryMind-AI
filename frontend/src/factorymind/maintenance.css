@@ -1,0 +1,26 @@
+.fm .work-summary,.work-totals,.work-edit,.work-edit>div{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.fm .work-summary{font-size:13px;padding:11px 18px}
+.fm .work-summary button{margin-left:auto;color:#006c67;font-weight:600}
+.fm .work-summary .work-flag{color:#ac342f}
+.work-totals{padding:12px}
+.fm .work-totals button{flex:1;justify-content:space-between;padding:13px 16px;font-size:14px}
+.fm .work-totals b{font-size:20px}
+.fm .work-totals button[aria-pressed=true]{background:#e5f4ef;border-color:#006c67}
+.work-edit{padding:16px;align-items:flex-end}
+.work-edit h2{width:100%}
+.work-edit label{display:grid;gap:5px;font-weight:550}
+.work-edit label:last-of-type{flex:1;min-width:180px}
+.work-edit textarea{font:13px 'Inter Variable',Arial,sans-serif;resize:vertical;border:1px solid #ccd5d6;padding:6px;border-radius:5px}
+.work details{margin-top:4px}
+.work summary{cursor:pointer;color:#006c67;font-size:12px}
+.work details p{white-space:pre-wrap;overflow-wrap:anywhere;max-width:300px}
+.work [data-phase]{white-space:nowrap;color:#995c05;font-weight:600}
+.work [data-phase="Completed"]{color:#006c67}
+.work [data-phase="In Progress"]{color:#365a79}
+.fm .fm-service-counts{grid-template-columns:repeat(5,minmax(0,1fr))}
+.fm .Maintenance i{background:#287397}
+.fm .fm-list span.Maintenance{width:auto;color:#205f80}
+.fm .fm-flag[data-state="Maintenance"]{background:#173d53;color:#def5ff;border-color:#97d9ff}
+.fm .fm-list .work-banner{color:#205f80;background:#eaf5fb;font-weight:600}
+.fm .work-edit .work-hint{width:100%;color:#205f80;padding:8px 12px;background:#eaf5fb}
+@media(max-width:620px){.fm .fm-service-counts{grid-template-columns:repeat(3,1fr);row-gap:12px}.fm .fm-service-counts div{padding-left:5px}}
